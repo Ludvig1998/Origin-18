@@ -1,0 +1,4 @@
+C:/Users/ludvi/OneDrive/Рабочий стол/Базовое программирование (Си++)/Домашние задания/Домашнее задание №10/Leaver_Project_CMake/out/build/x64-debug/CMakeFiles/LeaverDynamicLibrary.dir
+C:/Users/ludvi/OneDrive/Рабочий стол/Базовое программирование (Си++)/Домашние задания/Домашнее задание №10/Leaver_Project_CMake/out/build/x64-debug/CMakeFiles/Leaver_Project_CMake.dir
+C:/Users/ludvi/OneDrive/Рабочий стол/Базовое программирование (Си++)/Домашние задания/Домашнее задание №10/Leaver_Project_CMake/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/ludvi/OneDrive/Рабочий стол/Базовое программирование (Си++)/Домашние задания/Домашнее задание №10/Leaver_Project_CMake/out/build/x64-debug/CMakeFiles/rebuild_cache.dir

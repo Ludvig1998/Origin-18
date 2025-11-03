@@ -1,0 +1,6 @@
+# ninja log v5
+1	792	7832261092604312	CMakeFiles/LeaverDynamicLibrary.dir/LeaverDynamicLibrary.cpp.obj	81df2ea6b869041c
+16	560	7832265944541362	CMakeFiles/Leaver_Project_CMake.dir/Leaver_Project_CMake.cpp.obj	3bddc565df8dcaaa
+793	1079	7832261095305363	LeaverDynamicLibrary.lib	7e3033d1ae554aa2
+793	1079	7832261095305363	LeaverDynamicLibrary.dll	7e3033d1ae554aa2
+561	718	7832265945804095	Leaver_Project_CMake.exe	f35bced1de3acc28
